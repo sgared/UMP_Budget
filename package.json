@@ -1,0 +1,61 @@
+{
+  "name": "unionMorePerfect",
+  "version": "1.0.0",
+  "description": "Government Budget Transparency Platform",
+  "keywords": [
+    "government",
+    "budget",
+    "transparency",
+    "civic",
+    "democracy",
+    "public-finance"
+  ],
+  "homepage": "https://unionapp.gov",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unionapp/unionapp.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "UnionApp Team",
+    "email": "team@unionapp.gov",
+    "url": "https://unionapp.gov"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "type-check": "turbo type-check",
+      "clean": "turbo clean",
+      "web": "npm --prefix packages/web run dev",
+      "data:sync": "node scripts/sync-data.js",
+      "data:validate": "node scripts/validate-data.js",
+      "data:backup": "node scripts/backup-data.js",
+      "deploy:web": "cd packages/web && vercel deploy --prod"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "eslint-config-next": "14.0.4",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.1.0",
+    "turbo": "^1.10.16",
+    "typescript": "^5.3.2"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "axios": "^1.6.2",
+    "lodash": "^4.17.21"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "packageManager": "npm@10.2.4"
+}

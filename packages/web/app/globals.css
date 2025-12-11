@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Main Theme Colors from Design System */
+:root {
+  --color-deep-purple: #4A1A5C;
+  --color-light-gray: #E5E5E5;
+  --color-warm-gold: #F5A623;
+  --color-cool-slate: #5A6572;
+  --color-soft-cream: #F8F6F0;
+  --color-dark-violet: #2E5B4A;
+  --color-bright-indigo: #6C7CE8;
+  --color-lavender: #D4A5D4;
+  --color-ice-blue: #B8E0FF;
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 248, 246, 240; /* Soft Cream */
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    ),
+    rgb(var(--background-start-rgb));
+  background-color: var(--color-soft-cream);
+}
